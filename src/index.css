@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg: #07030f;
+  --panel: rgba(18, 10, 36, 0.72);
+  --panel-strong: rgba(22, 12, 43, 0.92);
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #f7f1ff;
+  --muted: #b8adce;
+  --neon: #8b5cf6;
+  --cyan: #2dd4bf;
+  --magenta: #ec4899;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 92, 246, 0.6) transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(139, 92, 246, 0.22), transparent 30%),
+    radial-gradient(circle at 80% 20%, rgba(45, 212, 191, 0.18), transparent 26%),
+    radial-gradient(circle at 50% 100%, rgba(236, 72, 153, 0.14), transparent 35%),
+    var(--bg);
+  color: var(--text);
+  font-family: "Sora", system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+  background-color: var(--panel);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+}
+
+.panel-outline {
+  position: relative;
+}
+
+.panel-outline::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.5), rgba(45, 212, 191, 0.15), rgba(236, 72, 153, 0.35));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.chart-tooltip {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(11, 6, 22, 0.94);
+  padding: 0.85rem 0.95rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #f5f3ff 0%, #c4b5fd 40%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
