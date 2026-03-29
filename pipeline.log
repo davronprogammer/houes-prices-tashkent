@@ -1,0 +1,46 @@
+2026-03-29 21:22:17,990 [INFO] ╔══════════════════════════════════════════════════════════╗
+2026-03-29 21:22:17,992 [INFO] ║   TOSHKENT UY IJARASI — TO'LIQ DATA PIPELINE             ║
+2026-03-29 21:22:17,992 [INFO] ║   Boshlandi: 2026-03-29 21:22:17                            ║
+2026-03-29 21:22:17,993 [INFO] ╚══════════════════════════════════════════════════════════╝
+2026-03-29 21:22:17,994 [INFO] 
+████████████████████████████████████████████████████████████
+2026-03-29 21:22:17,994 [INFO] █  BOSQICH 1: DATA COLLECTION
+2026-03-29 21:22:17,995 [INFO] ████████████████████████████████████████████████████████████
+2026-03-29 21:22:17,996 [INFO]   📊 Mock data generatsiya qilinmoqda: 5000 ta qator...
+2026-03-29 21:22:18,697 [INFO]   ✅ 5,000 ta qator yaratildi
+2026-03-29 21:22:51,723 [INFO]   💾 Raw: raw_data_ijara.csv | raw_data_ijara.xlsx
+2026-03-29 21:22:51,726 [INFO] 
+████████████████████████████████████████████████████████████
+2026-03-29 21:22:51,726 [INFO] █  BOSQICH 2: DATA CLEANING
+2026-03-29 21:22:51,727 [INFO] ████████████████████████████████████████████████████████████
+2026-03-29 21:22:51,789 [INFO]   ✅ Dublikatlar tozalandi
+2026-03-29 21:22:51,869 [INFO]   ✅ Ma'lumot turlari to'g'irlandi
+2026-03-29 21:22:51,983 [INFO]   ✅ Narxlar tozalandi
+2026-03-29 21:22:51,993 [INFO]   ✅ Rooms to'ldirildi
+2026-03-29 21:22:52,029 [INFO]   ✅ Area to'ldirildi
+2026-03-29 21:22:52,094 [INFO]   ✅ Qavat mantiqi tuzatildi
+2026-03-29 21:22:52,117 [INFO]   ✅ Outlier tozalandi | 5 ta olib tashlandi
+2026-03-29 21:22:52,150 [INFO]   📊 Cleaning: 5,000 → 4,995 qator | Bo'sh: 0 ta
+2026-03-29 21:23:28,303 [INFO]   💾 Cleaned: cleaned_data_ijara.csv | cleaned_data_ijara.xlsx
+2026-03-29 21:23:28,308 [INFO] 
+████████████████████████████████████████████████████████████
+2026-03-29 21:23:28,308 [INFO] █  BOSQICH 3: DATA TRANSFORMATION
+2026-03-29 21:23:28,309 [INFO] ████████████████████████████████████████████████████████████
+2026-03-29 21:23:28,349 [INFO]   ✅ Label Encoding
+2026-03-29 21:23:28,357 [INFO]   ✅ One-Hot Encoding: 13 ustun
+2026-03-29 21:23:28,385 [INFO]   ✅ price_category
+2026-03-29 21:23:28,596 [INFO]   ✅ floor_category
+2026-03-29 21:23:28,600 [INFO]   ✅ size_category
+2026-03-29 21:23:28,627 [INFO]   ✅ season, quarter, year_normalized
+2026-03-29 21:23:28,632 [INFO]   ✅ price_per_m2
+2026-03-29 21:23:28,647 [INFO]   ✅ district_avg_price
+2026-03-29 21:23:28,774 [INFO]   ✅ Min-Max va Z-score normalizatsiya
+2026-03-29 21:23:28,781 [INFO]   ✅ amenity_score (0–8)
+2026-03-29 21:23:28,782 [INFO]   📊 Transformation: 18 ustun → 55 ustun
+2026-03-29 21:24:34,726 [INFO]   💾 Transformed: transformed_data_ijara.csv | transformed_data_ijara.xlsx
+2026-03-29 21:24:34,767 [INFO] 
+████████████████████████████████████████████████████████████
+2026-03-29 21:24:34,774 [INFO] █  BOSQICH 4: FINAL DATASET
+2026-03-29 21:24:34,776 [INFO] ████████████████████████████████████████████████████████████
+2026-03-29 21:25:38,586 [INFO]   💾 Final: final_dataset_ijara.csv | final_dataset_ijara.xlsx
+2026-03-29 21:25:38,606 [INFO]   📊 Final Dataset: 4,995 qator | 37 ustun
